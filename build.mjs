@@ -6,6 +6,7 @@ import { existsSync } from 'node:fs';
 import { images } from './src/data.mjs';
 import { renderHome, renderBook, books, PUBLIC, SITE_URL } from './src/page.mjs';
 import { collections, renderTvHome, renderTvCollection, tvPaths } from './src/tv.mjs';
+import { tv } from './src/data.mjs';
 
 const DIST = 'dist';
 const FONTS = [
@@ -65,6 +66,13 @@ for (const c of collections) {
   await mkdir(`${DIST}/tv/${c.slug}`, { recursive: true });
   await writeFile(`${DIST}/tv/${c.slug}/index.html`, renderTvCollection(c));
 }
+// Which commit is live (Netlify sets COMMIT_REF) and how fresh the TindurTV data is.
+await writeFile(`${DIST}/build.json`, JSON.stringify({
+  commit: process.env.COMMIT_REF ?? null,
+  builtAt: new Date().toISOString(),
+  tvUpdated: tv.fetchedAt,
+  tvVideos: collections.reduce((n, c) => n + c.videos.length, 0),
+}, null, 1) + '\n');
 console.log(`${books.length} book pages`);
 console.log(`${tvPaths.length} TindurTV pages (${collections.map((c) => `${c.name}: ${c.videos.length}`).join(', ')})`);
 console.log(`Built dist/ (${PUBLIC ? 'PUBLIC: indexable' : 'not public: noindex'})`);

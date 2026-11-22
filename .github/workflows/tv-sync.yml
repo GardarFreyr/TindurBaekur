@@ -31,7 +31,8 @@ on:
       - 'src/tv.config.mjs'
 
 permissions:
-  contents: write   # only to commit src/tv-data.json and thumbnails
+  contents: write   # to commit src/tv-data.json and thumbnails
+  actions: write    # to keep this schedule switched on (see last step)
 
 # Never two syncs at once; a new one waits for the running one to finish.
 concurrency:
@@ -43,11 +44,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           ref: main
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with:
           node-version: 22
           cache: npm
@@ -95,3 +96,12 @@ jobs:
           done
           echo "::error::Could not push the TindurTV update after 3 attempts"
           exit 1
+
+      # GitHub switches off scheduled workflows in public repos after 60 days
+      # without commits. Weeks without new videos are normal here, so re-enable
+      # the workflow on every run to keep the schedule alive.
+      - name: Keep the schedule alive
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/tv-sync.yml/enable" && echo "Schedule kept enabled."

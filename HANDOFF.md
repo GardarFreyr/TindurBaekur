@@ -137,4 +137,6 @@ Source: Helgi's "Tindur - textar við bækurnar.docx" (20 book texts) + 13 new c
   - Requests time out after 20 s and retry with backoff, including on HTTP 429.
   - Only one sync runs at a time (`concurrency`).
 - Each run's result (added, removed, kept, warnings) is in the Actions run summary.
-- Actions minutes: about 2–4 minutes per run, well inside the free allowance for private repos.
+- The repo is public, so Actions minutes are free. GitHub disables schedules in public repos after 60 days without commits; the workflow's last step re-enables itself on every run to prevent that.
+- Each run posts a one-line notice (counts, added/removed) on the run page, readable without signing in.
+- `https://tindurutgafa.is/build.json` shows the live commit (`COMMIT_REF` from Netlify), build time and the TindurTV data date and video count.

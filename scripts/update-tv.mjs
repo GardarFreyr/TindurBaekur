@@ -129,6 +129,7 @@ try {
   console.log(counts);
   for (const [k, xs] of Object.entries(report)) if (xs.length) console.log(`${k}: ${xs.length}\n  ${xs.join('\n  ')}`);
   for (const w of warnings) if (gh) console.log(`::warning::${w}`);
+  if (gh) console.log(`::notice title=TindurTV sync::${changed ? `Videos changed (${report.added.length} added, ${report.removed.length} removed, ${report.updated.length} updated). ` : 'No changes. '}${counts}`);
 
   if (changed) {
     data.fetchedAt = new Date().toISOString().slice(0, 10);
