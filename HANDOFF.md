@@ -124,3 +124,17 @@ Source: Helgi's "Tindur - textar við bækurnar.docx" (20 book texts) + 13 new c
 - Playback: the site shows a thumbnail with a play button, and nothing loads from YouTube until a visitor presses play. Videos are embedded privacy-enhanced (youtube-nocookie.com). Every video also links straight to YouTube, and the cards work as plain YouTube links without JavaScript. Clicking a card plays it in the page's player and sets `#v=<id>`, so the link can be shared.
 - Display titles are the YouTube titles with the series name trimmed off (`displayTitle()`); the original is kept as `youtubeTitle`. Card text is the first paragraph of the YouTube description. Episode numbers are shown only for Sorgin gleymir engum, where the descriptions state them.
 - Wording I wrote (needs Helgi's OK): "Sögur í mynd", the TindurTV intro line, and the one-line intro for each collection.
+
+## Update 2026-11-22 – TindurTV syncs automatically
+- `.github/workflows/tv-sync.yml` runs `npm run tv:update` twice a day (cron 06:23 and 18:23 UTC; GitHub often starts scheduled runs late), on manual "Run workflow", and on pushes that change the sync code. If the videos changed it checks that the site builds, commits `src/tv-data.json` plus any new thumbnails to `main` as github-actions[bot], and Netlify deploys that push. No change means no commit and no deploy.
+- Helgi's part: upload to TindurTV and add the video to the right playlist. It shows on the site after the next run, usually within 12 hours.
+- Safeguards (`scripts/tv-sync-lib.mjs`, tested in `scripts/tv-sync.test.mjs`, `npm test`):
+  - If a playlist page fails, the playlist's RSS feed is used to find new videos; nothing is removed from that collection in that run.
+  - If YouTube cannot be read at all, the run fails (red in Actions, GitHub emails the repo owner) and nothing is written.
+  - Existing videos keep their details when a watch page is blocked or rate-limited.
+  - A video is removed only when it is out of all its collection's playlists (all read successfully), or YouTube says it is private or deleted. More than 3 removals in one run, or an emptied collection, aborts the run. Tick "allow_removals" on a manual run to allow a larger cleanup.
+  - Video ids are validated, other channels' videos are ignored, and a video in two collections' playlists appears once (in the first collection).
+  - Requests time out after 20 s and retry with backoff, including on HTTP 429.
+  - Only one sync runs at a time (`concurrency`).
+- Each run's result (added, removed, kept, warnings) is in the Actions run summary.
+- Actions minutes: about 2–4 minutes per run, well inside the free allowance for private repos.

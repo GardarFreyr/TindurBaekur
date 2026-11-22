@@ -1,0 +1,97 @@
+# TindurTV: pick up new videos from Helgi's YouTube playlists automatically.
+#
+# Twice a day this runs `npm run tv:update`. If the videos changed, it checks
+# that the site still builds, commits src/tv-data.json (and any new thumbnails)
+# to main, and Netlify deploys that commit like any other push.
+# When nothing changed, nothing is committed and Netlify does nothing.
+#
+# GitHub starts scheduled runs late when it is busy (often 5–30 minutes, at
+# times longer), so treat the times below as "roughly", not exact.
+#
+# Run it by hand: GitHub → Actions → "TindurTV sync" → Run workflow.
+
+name: TindurTV sync
+
+on:
+  schedule:
+    - cron: '23 6 * * *'    # ~06:23 UTC (Iceland is UTC all year)
+    - cron: '23 18 * * *'   # ~18:23 UTC
+  workflow_dispatch:
+    inputs:
+      allow_removals:
+        description: 'Allow more than 3 videos to be removed in this run'
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/tv-sync.yml'
+      - 'scripts/update-tv.mjs'
+      - 'scripts/tv-sync-lib.mjs'
+      - 'src/tv.config.mjs'
+
+permissions:
+  contents: write   # only to commit src/tv-data.json and thumbnails
+
+# Never two syncs at once; a new one waits for the running one to finish.
+concurrency:
+  group: tindurtv-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Test the sync rules
+        run: npm test
+
+      - name: Fetch videos from YouTube
+        env:
+          TV_ALLOW_REMOVALS: ${{ inputs.allow_removals && '1' || '0' }}
+          TV_COMMIT_MSG_FILE: ${{ runner.temp }}/tv-commit-msg.txt
+        run: npm run tv:update
+
+      - name: Anything changed?
+        id: diff
+        run: |
+          git add -A src/tv-data.json originals/tv
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No video changes. Nothing to commit."
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            git diff --cached --stat
+          fi
+
+      - name: Check the site still builds
+        if: steps.diff.outputs.changed == 'true'
+        env:
+          TINDUR_PUBLIC: '1'
+        run: npm run build
+
+      - name: Commit and push
+        if: steps.diff.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -F "$RUNNER_TEMP/tv-commit-msg.txt"
+          for i in 1 2 3; do
+            git push origin HEAD:main && exit 0
+            echo "Push rejected (main moved on); rebasing and retrying..."
+            sleep $((i * 5))
+            git pull --rebase origin main
+          done
+          echo "::error::Could not push the TindurTV update after 3 attempts"
+          exit 1

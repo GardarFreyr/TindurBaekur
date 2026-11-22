@@ -1,11 +1,12 @@
 {
   "name": "tindur-demo",
   "version": "1.0.0",
-  "description": "Tindur homepage demo – local only, not for deployment",
+  "description": "Website for Bókaútgáfan Tindur (tindurutgafa.is)",
   "scripts": {
     "build": "node build.mjs",
     "preview": "python3 -m http.server 4321 --bind 127.0.0.1 -d dist",
-    "tv:update": "node scripts/update-tv.mjs"
+    "tv:update": "node scripts/update-tv.mjs",
+    "test": "node --test scripts/*.test.mjs"
   },
   "keywords": [],
   "author": "",
