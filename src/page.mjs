@@ -1,5 +1,6 @@
 import { images, series, contact } from './data.mjs';
 import { books } from './books.mjs';
+import { tvHomeSection } from './tv.mjs';
 
 // Launch switch. TINDUR_PUBLIC=1 makes the site indexable (no noindex, adds
 // canonical URLs and a sitemap). Keep it off until the client approves launch.
@@ -41,6 +42,7 @@ const navItems = [
   ['/#forsida', 'Forsíða'],
   ['/#baekur', 'Bækur'],
   ['/#barnabaekur', 'Barnabækur'],
+  ['/tv/', 'TindurTV'],
   ['/#um-tind', 'Um Tind'],
   ['/#hafa-samband', 'Hafa samband'],
 ];
@@ -247,6 +249,8 @@ function homeBody() {
       </div>
     </section>
 
+${tvHomeSection()}
+
     <!-- ABOUT -->
     <section class="about" id="um-tind" aria-labelledby="about-title">
       <div class="container about__grid">
@@ -329,4 +333,4 @@ export function renderBook(b) {
   });
 }
 
-export { books, bySlug };
+export { books, bySlug, esc, picture, layout };

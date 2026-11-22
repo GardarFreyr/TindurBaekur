@@ -4,7 +4,8 @@
   "description": "Tindur homepage demo – local only, not for deployment",
   "scripts": {
     "build": "node build.mjs",
-    "preview": "python3 -m http.server 4321 --bind 127.0.0.1 -d dist"
+    "preview": "python3 -m http.server 4321 --bind 127.0.0.1 -d dist",
+    "tv:update": "node scripts/update-tv.mjs"
   },
   "keywords": [],
   "author": "",

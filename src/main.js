@@ -59,6 +59,70 @@
     });
   }
 
+  // ---- TindurTV player: nothing loads from YouTube until a visitor presses play ----
+  const player = document.querySelector('[data-player]');
+  const tvJson = document.getElementById('tv-data');
+  if (player && tvJson) {
+    const data = JSON.parse(tvJson.textContent);
+    const frame = player.querySelector('[data-frame]');
+    const $ = (k) => player.querySelector(`[data-p-${k}]`);
+
+    const embed = (id) => {
+      const v = data[id];
+      const f = document.createElement('iframe');
+      f.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&playsinline=1`;
+      f.title = v.title;
+      f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      f.allowFullscreen = true;
+      f.referrerPolicy = 'strict-origin-when-cross-origin';
+      frame.replaceChildren(f);
+      frame.classList.add('is-playing');
+    };
+    const select = (id, { play = false } = {}) => {
+      const v = data[id];
+      if (!v) return false;
+      frame.dataset.id = id;
+      $('series').textContent = v.series;
+      $('title').textContent = v.title;
+      $('meta').textContent = v.meta;
+      $('desc').textContent = v.desc;
+      $('url').href = v.url;
+      document.querySelectorAll('[data-video]').forEach((a) => a.toggleAttribute('aria-current', a.dataset.video === id));
+      if (play) { embed(id); return true; }
+      // Show that episode's thumbnail with a play button until it is pressed.
+      const pic = document.querySelector(`[data-video="${id}"] picture`);
+      frame.classList.remove('is-playing');
+      frame.replaceChildren(...(pic ? [pic.cloneNode(true)] : []), playButton(v.title));
+      frame.querySelectorAll('img').forEach((i) => { i.loading = 'eager'; });
+      return true;
+    };
+    const playButton = (title) => {
+      const b = document.createElement('button');
+      b.type = 'button'; b.className = 'tv-player__play'; b.dataset.play = '';
+      b.setAttribute('aria-label', `Spila: ${title}`);
+      b.innerHTML = document.querySelector('.tv-play').outerHTML;
+      return b;
+    };
+
+    frame.addEventListener('click', (e) => {
+      if (!e.target.closest('[data-play]')) return;
+      const id = frame.dataset.id;
+      if (data[id]?.embeddable === false) { window.open(data[id].url, '_blank', 'noopener'); return; }
+      embed(id);
+    });
+    document.addEventListener('click', (e) => {
+      const a = e.target.closest('a[data-video]');
+      if (!a || a.hasAttribute('data-external') || e.metaKey || e.ctrlKey || e.shiftKey || !data[a.dataset.video]) return;
+      e.preventDefault();
+      select(a.dataset.video, { play: true });
+      history.replaceState(null, '', `#v=${a.dataset.video}`);
+      player.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+    });
+    const fromHash = location.hash.match(/^#v=([\w-]{11})$/);
+    if (fromHash) select(fromHash[1]);
+    else document.querySelectorAll(`[data-video="${frame.dataset.id}"]`).forEach((a) => a.setAttribute('aria-current', ''));
+  }
+
   // ---- Gentle reveal on scroll ----
   const items = document.querySelectorAll('[data-reveal]');
   if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) {

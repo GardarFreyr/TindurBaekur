@@ -1,0 +1,790 @@
+{
+ "channel": {
+  "id": "UC0day7iA-LGriGhZb3hnxPg",
+  "name": "TindurTV",
+  "url": "https://www.youtube.com/@TindurTV"
+ },
+ "fetchedAt": "2026-11-22",
+ "collections": {
+  "blik-ur-bernsku": [
+   {
+    "id": "M3gifX0qHhA",
+    "title": "Árni Tryggvason leikari Hrísey",
+    "youtubeTitle": "Blik úr bernsku 1 - Árni Tryggvason leikari Hrísey.",
+    "description": "Árni Tryggvason leikari á bernskuslóðum, Hrísey. Hluti af sjónvarpsseríunni Blik úr bernsku. Dagskrárgerð: Helgi Jónsson.",
+    "series": "blik-ur-bernsku",
+    "season": 1,
+    "episode": null,
+    "publishDate": "2023-04-16",
+    "seconds": 1638,
+    "embeddable": true,
+    "thumbnail": {
+     "file": "tv/M3gifX0qHhA.jpg",
+     "width": 1280,
+     "height": 720
+    },
+    "url": "https://www.youtube.com/watch?v=M3gifX0qHhA"
+   },
+   {
+    "id": "Zxb4bJgsZxY",
+    "title": "Hildur Eir Bolladóttir, prestur",
+    "youtubeTitle": "Hildur Eir Bolladóttir, prestur  (Blik úr bernsku)",
+    "description": "Viðtal við Hildi Eir, prest á Akureyri, en hún ólst upp á Laufási, sögufrægum stað í Eyjafirði.",
+    "series": "blik-ur-bernsku",
+    "season": 1,
+    "episode": null,
+    "publishDate": "2023-04-17",
+    "seconds": 1734,
+    "embeddable": true,
+    "thumbnail": {
+     "file": "tv/Zxb4bJgsZxY.jpg",
+     "width": 1280,
+     "height": 720
+    },
+    "url": "https://www.youtube.com/watch?v=Zxb4bJgsZxY"
+   },
+   {
+    "id": "nuatkZDMhRs",
+    "title": "Valgerður Sverrisdóttir",
+    "youtubeTitle": "Valgerður Sverrisdóttir",
+    "description": "Stelpan sem missti pabba sinn ... tíu ára. Hluti af sjónvarpsseríunni BLIK ÚR BERNSKU.",
+    "series": "blik-ur-bernsku",
+    "season": 1,
+    "episode": null,
+    "publishDate": "2023-04-17",
+    "seconds": 1739,
+    "embeddable": true,
+    "thumbnail": {
+     "file": "tv/nuatkZDMhRs.jpg",
+     "width": 1280,
+     "height": 720
+    },
+    "url": "https://www.youtube.com/watch?v=nuatkZDMhRs"
+   },
+   {
+    "id": "wUfG-lzfeh4",
+    "title": "Ómar Ragnarsson",
+    "youtubeTitle": "Ómar Ragnarsson (Blik úr bernsku)",
+    "description": "Æskuhetja - Ómar - maður sem kunnni allt - samdi allt - ég veit engan snjallari.",
+    "series": "blik-ur-bernsku",
+    "season": 1,
+    "episode": null,
+    "publishDate": "2023-04-17",
+    "seconds": 1644,
+    "embeddable": true,
+    "thumbnail": {
+     "file": "tv/wUfG-lzfeh4.jpg",
+     "width": 1280,
+     "height": 720
+    },
+    "url": "https://www.youtube.com/watch?v=wUfG-lzfeh4"
+   },
+   {
+    "id": "8iA7o8kA4lc",
+    "title": "Pálmi Gunnarsson, tónlistarmaður",
+    "youtubeTitle": "Pálmi Gunnarsson, tónlistarmaður (Blik úr bernsku)",
+    "description": "Við hittum Pálma Gunnarsson, tónlistarmann, á bernskuslóðum, Vopnafirði. Hluti af seríunni BLIK ÚR BERNSKU.",
+    "series": "blik-ur-bernsku",
+    "season": 1,
+    "episode": null,
+    "publishDate": "2023-04-19",
+    "seconds": 1618,
+    "embeddable": true,
+    "thumbnail": {
+     "file": "tv/8iA7o8kA4lc.jpg",
+     "width": 1280,
+     "height": 720
+    },
+    "url": "https://www.youtube.com/watch?v=8iA7o8kA4lc"
+   },
+   {
+    "id": "PS8kCbVr4vk",
+    "title": "Hjörleifur Guttormsson, fræðingur, þingmaður, ráðherra",
+    "youtubeTitle": "Hjörleifur Guttormsson, fræðingur, þingmaður, ráðherra.",
+    "description": "Hjörleifur Guttormsson og ég áttum yndislegan dag fyrir austan - fallegan og sólríkan. Hjörleifur er sagnabrunnur, hlýr, en maður þarf að hitta hann til að skynja fegurðina og fróðleikinn - maðurinn er lifandi tölva, límheili. Sennilega sá sem hefur komið mér mest á óvart í lífinu.",
+    "series": "blik-ur-bernsku",
+    "season": 1,
+    "episode": null,
+    "publishDate": "2023-04-19",
+    "seconds": 1744,
+    "embeddable": true,
+    "thumbnail": {
+     "file": "tv/PS8kCbVr4vk.jpg",
+     "width": 1280,
+     "height": 720
+    },
+    "url": "https://www.youtube.com/watch?v=PS8kCbVr4vk"
+   },
+   {
+    "id": "1OhsI_E3-2g",
+    "title": "Herdís Egilsdóttir, kennari og rithöfundur",
+    "youtubeTitle": "Herdís Egilsdóttir, kennari og rithöfundur.",
+    "description": "Herdís segir frá bernsku sinni á Húsavík.",
+    "series": "blik-ur-bernsku",
+    "season": 1,
+    "episode": null,
+    "publishDate": "2023-04-20",
+    "seconds": 1694,
+    "embeddable": true,
+    "thumbnail": {
+     "file": "tv/1OhsI_E3-2g.jpg",
+     "width": 1280,
+     "height": 720
+    },
+    "url": "https://www.youtube.com/watch?v=1OhsI_E3-2g"
+   },
+   {
+    "id": "64fD7jFwBZw",
+    "title": "Helgi Daníelsson, Skagamaður, Grímseyingur",
+    "youtubeTitle": "Helgi Daníelsson, Skagamaður, Grímseyingur.",
+    "description": "Hann er eini karlmaðurinn sem hefur verið gerður heiðursmaður í kvenfélagi Grímseyinga, geri aðrir betur, fyrrum landsliðsmarkvörður í fótbolta, hrjúfur þegar hann vildi svo við hafa, en innst ljúfur sem lamb. Hitti hann síðast á sjúkrahúsinu á Akranesi fáum dögum fyrir dauðann. Hann leit upp, sá mig á stólnum þar sem ég hafði setið í tvo tíma tæpa og horft á hann sofa, og sagði: Nei, þú hér? - Ég held nefnilega að hann hafi verið kominn á annan stað. Nafni dó 1. maí 2014. Ég sakna vinar.",
+    "series": "blik-ur-bernsku",
+    "season": 1,
+    "episode": null,
+    "publishDate": "2023-04-20",
+    "seconds": 1708,
+    "embeddable": true,
+    "thumbnail": {
+     "file": "tv/64fD7jFwBZw.jpg",
+     "width": 1280,
+     "height": 720
+    },
+    "url": "https://www.youtube.com/watch?v=64fD7jFwBZw"
+   },
+   {
+    "id": "1Nj0NfTqXW4",
+    "title": "Árni Johnsen (1944-2023)",
+    "youtubeTitle": "Árni Johnsen (1944-2023)",
+    "description": "Árni Johnsen var borinn til grafar í Vestmannaeyjum í dag. Með honum er horfinn einn litríkasti persónuleiki þjóðarinnar. Helgi Jónsson og Friðþjófur Helgason hittu Árna á heimavelli einn sumardag og þar sagði hann frá bernskuslóðum og æskutíð, sjálfum Vestmannaeyjum, þar sem birtan er sterkasta aflið.",
+    "series": "blik-ur-bernsku",
+    "season": 1,
+    "episode": null,
+    "publishDate": "2023-06-23",
+    "seconds": 1734,
+    "embeddable": true,
+    "thumbnail": {
+     "file": "tv/1Nj0NfTqXW4.jpg",
+     "width": 1280,
+     "height": 720
+    },
+    "url": "https://www.youtube.com/watch?v=1Nj0NfTqXW4"
+   },
+   {
+    "id": "3a7v9-2dDFo",
+    "title": "Pálmi Gestsson, leikari",
+    "youtubeTitle": "Pálmi Gestsson, leikari - (Blik 2)",
+    "description": "Pálmi Gestsson leikari ólst upp í Bolungarvík, en þar er hans heimahöfn. Blik úr bernsku þáttaröðin fjallar um jarðveginn sem fólk sprettur upp úr.",
+    "series": "blik-ur-bernsku",
+    "season": 2,
+    "episode": null,
+    "publishDate": "2023-12-25",
+    "seconds": 1808,
+    "embeddable": true,
+    "thumbnail": {
+     "file": "tv/3a7v9-2dDFo.jpg",
+     "width": 1280,
+     "height": 720
+    },
+    "url": "https://www.youtube.com/watch?v=3a7v9-2dDFo"
+   },
+   {
+    "id": "UTJMvVIqgjA",
+    "title": "Sigríður Ella Magnúsdóttir, óperusöngkona",
+    "youtubeTitle": "Sigríður Ella Magnúsdóttir, óperusöngkona (Blik 2)",
+    "description": "Sigríður Ella Magnúsdóttir fæddist í Reykjavík en bjó lengi í útlöndum þar sem hún söng við helstu hallir heims.",
+    "series": "blik-ur-bernsku",
+    "season": 2,
+    "episode": null,
+    "publishDate": "2023-12-26",
+    "seconds": 1722,
+    "embeddable": true,
+    "thumbnail": {
+     "file": "tv/UTJMvVIqgjA.jpg",
+     "width": 1280,
+     "height": 720
+    },
+    "url": "https://www.youtube.com/watch?v=UTJMvVIqgjA"
+   },
+   {
+    "id": "7P1HNID68_8",
+    "title": "Guðni Ágústsson",
+    "youtubeTitle": "Guðni Ágústsson - (Blik 2)",
+    "description": "Guðni Ágústsson, fyrrum þingmaður og ráðherra, fæddist á Brúnastöðum. Systkinin voru alls 16, faðirinn frægur bóndi og þingmaður, móðirin hlédræg og heimakær.",
+    "series": "blik-ur-bernsku",
+    "season": 2,
+    "episode": null,
+    "publishDate": "2023-12-27",
+    "seconds": 1624,
+    "embeddable": true,
+    "thumbnail": {
+     "file": "tv/7P1HNID68_8.jpg",
+     "width": 1280,
+     "height": 720
+    },
+    "url": "https://www.youtube.com/watch?v=7P1HNID68_8"
+   },
+   {
+    "id": "cX4NC5PC-Vk",
+    "title": "Tryggvi Gíslason, skólameistari MA",
+    "youtubeTitle": "Tryggvi Gíslason, skólameistari MA (Blik 2)",
+    "description": "Tryggvi Gíslason fæddist 1938 í Norðfirði, yngstur í sínum systkinahópi, en fluttist sjö ára til Akureyrar. Hér segir hann frá sínum bernskublikum.",
+    "series": "blik-ur-bernsku",
+    "season": 2,
+    "episode": null,
+    "publishDate": "2023-12-29",
+    "seconds": 1709,
+    "embeddable": true,
+    "thumbnail": {
+     "file": "tv/cX4NC5PC-Vk.jpg",
+     "width": 1280,
+     "height": 720
+    },
+    "url": "https://www.youtube.com/watch?v=cX4NC5PC-Vk"
+   },
+   {
+    "id": "K752xDaEiA4",
+    "title": "Tinna Gunnlaugsdóttir, leikkona",
+    "youtubeTitle": "Tinna Gunnlaugsdóttir, leikkona",
+    "description": "Tinna Gunnlaugsdóttir er ein þekktasta leikkona landsins, dóttir Herdísar Þorvaldsdóttur, systir Hrafns, gift Agli Ólafssyni söngvara, móðir Ólafs Egils leikara og leikstjóra.",
+    "series": "blik-ur-bernsku",
+    "season": 2,
+    "episode": null,
+    "publishDate": "2023-12-29",
+    "seconds": 1643,
+    "embeddable": true,
+    "thumbnail": {
+     "file": "tv/K752xDaEiA4.jpg",
+     "width": 1280,
+     "height": 720
+    },
+    "url": "https://www.youtube.com/watch?v=K752xDaEiA4"
+   },
+   {
+    "id": "XHv-mLKnzEk",
+    "title": "Matthías Johannessen",
+    "youtubeTitle": "Matthías Johannessen - (Blik 2)",
+    "description": "Matthías Johannessen, skáld og fyrrverandi ritstjóri Morgunblaðsins (1930-2024). Þáttaröðin BLIK ÚR BERNSKU 2. Matthías lést 11. mars og var borinn til grafar 4. apríl. Viðtal tekið 20. maí 2015.",
+    "series": "blik-ur-bernsku",
+    "season": 2,
+    "episode": null,
+    "publishDate": "2024-04-04",
+    "seconds": 1825,
+    "embeddable": true,
+    "thumbnail": {
+     "file": "tv/XHv-mLKnzEk.jpg",
+     "width": 480,
+     "height": 360
+    },
+    "url": "https://www.youtube.com/watch?v=XHv-mLKnzEk"
+   },
+   {
+    "id": "zlJ2vbCXLsc",
+    "title": "Laddi",
+    "youtubeTitle": "Laddi (Blik úr bernsku 2)",
+    "description": "Hann var skírður Þórhallur en allir þekkja hann sem Ladda. Hér segir hann af mikilli einlægni frá bernsku sinni í Hafnarfirði, sem var ekki alltaf auðveld eftir skilnað foreldranna. En dvölin í Miðey hefur sennilega bjargað sálarheill hans. Hér er Laddi, litli fornleifafræðingurinn, algjörlega frábær. Frumsýning.",
+    "series": "blik-ur-bernsku",
+    "season": 2,
+    "episode": null,
+    "publishDate": "2024-05-17",
+    "seconds": 1631,
+    "embeddable": true,
+    "thumbnail": {
+     "file": "tv/zlJ2vbCXLsc.jpg",
+     "width": 480,
+     "height": 360
+    },
+    "url": "https://www.youtube.com/watch?v=zlJ2vbCXLsc"
+   },
+   {
+    "id": "K2bI8wi403g",
+    "title": "Guðrún Helgadóttir",
+    "youtubeTitle": "Guðrún Helgadóttir (Blik úr bernsku 2)",
+    "description": "Þáttaröðin BLIK ÚR BERNSKU 2. Guðrún Helgadóttir, borgarfulltrúi, þingmaður, fyrsti forseti alþingis í heiminum, rithöfundur og móðir, lést 23. mars 2022. Hér segir Guðrún frá formæðrum og feðrum, æskuheimilinu á Jófríðarstöðum í Hafnarfirði, móðurinni sem var „fín með sig“, pabbanum sem hún „kynntist lítið“, og fyrstu ástinni sem var um leið fyrsta sorgin. Dagskrárgerð: Helgi Jónsson.",
+    "series": "blik-ur-bernsku",
+    "season": 2,
+    "episode": null,
+    "publishDate": "2024-08-15",
+    "seconds": 1733,
+    "embeddable": true,
+    "thumbnail": {
+     "file": "tv/K2bI8wi403g.jpg",
+     "width": 1280,
+     "height": 720
+    },
+    "url": "https://www.youtube.com/watch?v=K2bI8wi403g"
+   },
+   {
+    "id": "5CCqCuS34C4",
+    "title": "Laddi (meira af mömmu)",
+    "youtubeTitle": "Laddi - Blik úr bernsku (meira af mömmu)",
+    "description": "Hér segir Laddi frá því þegar hann fór 9 ára með Unu Huld, móður sinni, til Raufarhafnar, þar sem hún var í síldinni. Sú ferð var mikið ævintýri, sem endaði þó ekki nógu vel. Þetta er framhald af Laddaþættinum sem birtist hér fyrir nokkru, en þar rifjaði þessi mikli meistari upp bernskuár sín í Hafnarfirði, og ekki síður í sveitinni, sem bókstaflega bjargaði lífi hans.",
+    "series": "blik-ur-bernsku",
+    "season": 2,
+    "episode": null,
+    "publishDate": "2024-10-11",
+    "seconds": 544,
+    "embeddable": true,
+    "thumbnail": {
+     "file": "tv/5CCqCuS34C4.jpg",
+     "width": 1280,
+     "height": 720
+    },
+    "url": "https://www.youtube.com/watch?v=5CCqCuS34C4"
+   },
+   {
+    "id": "kOmrcIsgd-8",
+    "title": "Vigdís Finnbogadóttir",
+    "youtubeTitle": "Vigdís Finnbogadóttir-Blik úr bernsku",
+    "description": "Hér kemur þáttur í röðinni BLIK ÚR BERNSKU. Að þessu sinni er það Vigdís Finnbogadóttir, fyrrum forseti Íslands (1980-1996). Hér er hvorki fjallað um forsetatíðina né frægðarár, heldur jarðveginn sem hún spratt upp úr, foreldra, afa og ömmur, og ekki síst Þorvald (Bóa) yngri bróður hennar sem drukknaði tvítugur. Það var harmur lífs míns, segir Vigdís. Þessi þáttur er blik úr bernsku hennar, fortíð og samtíð. Dagskrárgerð: Helgi Jónsson.",
+    "series": "blik-ur-bernsku",
+    "season": 2,
+    "episode": null,
+    "publishDate": "2025-07-01",
+    "seconds": 2860,
+    "embeddable": true,
+    "thumbnail": {
+     "file": "tv/kOmrcIsgd-8.jpg",
+     "width": 1280,
+     "height": 720
+    },
+    "url": "https://www.youtube.com/watch?v=kOmrcIsgd-8"
+   },
+   {
+    "id": "u_x9CZCfBwY",
+    "title": "Ingibjörg Pálmadóttir",
+    "youtubeTitle": "Ingibjörg Pálmadóttir - Blik úr bernsku",
+    "description": "Ingibjörg Pálmadóttir hefur búið lungann úr ævi á Akranesi með sínum manni, Haraldi Sturlaugssyni og fjórum sonum. Þar var hún hjúkrunarfræðingur og bæjarfulltrúi, síðar þingmaður Vesturlands og ráðherra. En fædd og uppalin er hún á Hvolsvelli, þar sem þessi þáttur var tekinn, æskuheimilinu. Móður hennar, Margréti Ísleifsdóttur, bregður fyrir stutta stund, en sú ljúfa kona lést skömmu síðar.",
+    "series": "blik-ur-bernsku",
+    "season": 3,
+    "episode": null,
+    "publishDate": "2025-12-31",
+    "seconds": 1853,
+    "embeddable": true,
+    "thumbnail": {
+     "file": "tv/u_x9CZCfBwY.jpg",
+     "width": 1280,
+     "height": 720
+    },
+    "url": "https://www.youtube.com/watch?v=u_x9CZCfBwY"
+   }
+  ],
+  "sorgin-gleymir-engum": [
+   {
+    "id": "WtvFK_mjaVE",
+    "title": "Anna Borg",
+    "youtubeTitle": "Sorgin gleymir engum - Anna Borg",
+    "description": "Hér birtist 1. þáttur í seríu sem hefur fengið nafnið SORGIN GLEYMIR ENGUM. Fyrsti viðmælandi er Anna Borg Harðardóttir, leikskólastjóri í Hafnarfirði. Hún missti eiginmann sinn, Jón Gunnar Grjetarsson, sjónvarpsfréttamann á RÚV, árið 2007, 46 ára gamlan. Þau áttu þrjú börn, Andra, Söndru og Tinnu.",
+    "series": "sorgin-gleymir-engum",
+    "season": null,
+    "episode": 1,
+    "publishDate": "2025-10-19",
+    "seconds": 3708,
+    "embeddable": true,
+    "thumbnail": {
+     "file": "tv/WtvFK_mjaVE.jpg",
+     "width": 1280,
+     "height": 720
+    },
+    "url": "https://www.youtube.com/watch?v=WtvFK_mjaVE"
+   },
+   {
+    "id": "1NRlBcbMEnw",
+    "title": "Sprengingin á Ási 1946",
+    "youtubeTitle": "Sprengingin á Ási 1946",
+    "description": "8. nóvember 2026 eru 80 ár síðan sprengingin á Ási skók þjóðina. Þá dóu bóndi með þrem ungum börnum. Á Ási í Fellum bjuggu tveir bræður með fjölskyldur sínar. Í þessum þætti segir Ragnheiður Kristjánsdóttir okkur frá þessum skelfilega atburði. Þetta er 2. þátturinn í þáttaröðinni SORGIN GLEYMIR ENGUM eftir Helga Jónsson.",
+    "series": "sorgin-gleymir-engum",
+    "season": null,
+    "episode": 2,
+    "publishDate": "2026-11-06",
+    "seconds": 2926,
+    "embeddable": true,
+    "thumbnail": {
+     "file": "tv/1NRlBcbMEnw.jpg",
+     "width": 1280,
+     "height": 720
+    },
+    "url": "https://www.youtube.com/watch?v=1NRlBcbMEnw"
+   }
+  ],
+  "stakir-thaettir": [
+   {
+    "id": "3ri3GMgO4mg",
+    "title": "Ómar og Baggalútur",
+    "youtubeTitle": "Ómar og Baggalútur",
+    "description": "Ómar Ragnarsson var heiðursgestur á jólatónleikum Baggalúts í Háskólabíói í desember 2016. Hér er stubbur frá þeirri skemmtun. Ómar segir nokkra brandara í byrjun og svo flytur hann eitt hressilegasta jólalag allra tíma.",
+    "series": "stakir-thaettir",
+    "season": null,
+    "episode": null,
+    "publishDate": "2026-11-20",
+    "seconds": 829,
+    "embeddable": true,
+    "thumbnail": {
+     "file": "tv/3ri3GMgO4mg.jpg",
+     "width": 1280,
+     "height": 720
+    },
+    "url": "https://www.youtube.com/watch?v=3ri3GMgO4mg"
+   },
+   {
+    "id": "9atbEIVcsSI",
+    "title": "Réttir við Mývatn",
+    "youtubeTitle": "Réttir við Mývatn",
+    "description": "Þetta innslag þarfnast ekki skýringa. Lömbin leika sér fram á haust þegar alvara lífsins tekur við. Mývatn eitt haustið.",
+    "series": "stakir-thaettir",
+    "season": null,
+    "episode": null,
+    "publishDate": "2026-10-27",
+    "seconds": 214,
+    "embeddable": true,
+    "thumbnail": {
+     "file": "tv/9atbEIVcsSI.jpg",
+     "width": 1280,
+     "height": 720
+    },
+    "url": "https://www.youtube.com/watch?v=9atbEIVcsSI"
+   },
+   {
+    "id": "MqL0-Pekeew",
+    "title": "Ellert Schram segir frá",
+    "youtubeTitle": "Ellert Schram segir frá",
+    "description": "Í þessu innslagi segir frá KR-ingi nr. 1, sem er öllum gleymdur. Hann hét Erlendur Ó. Pétursson (1893-1958) og eiga KR-ingar honum mikið að þakka. Hann hafði ekki tíma fyrir fjölskyldu því hann var giftur KR. Ellert Schram (1939-2025) var ungur þegar Erlendur dó en man hann þó. Hér hjálpar hann okkur að muna.",
+    "series": "stakir-thaettir",
+    "season": null,
+    "episode": null,
+    "publishDate": "2026-10-11",
+    "seconds": 944,
+    "embeddable": true,
+    "thumbnail": {
+     "file": "tv/MqL0-Pekeew.jpg",
+     "width": 1280,
+     "height": 720
+    },
+    "url": "https://www.youtube.com/watch?v=MqL0-Pekeew"
+   },
+   {
+    "id": "bU3wlapHpl8",
+    "title": "Leifturskvöld",
+    "youtubeTitle": "Leifturskvöld",
+    "description": "Ævintýrið um Leiftur stóð í nokkur ár en liðið féll endanlega árið 2000. Eitt maíkvöld fyrir stuttu hittist fólk í Tjarnarborg Ólafsfirði til að rifja upp þennan tíma og þá var hlaðið í viðtöl og myndir teknar sem birtast í þessum þætti. Ekki er hægt að segja allt á hálftíma, en þátturinn ætti að segja fólki eitthvað um umfang ævintýrsins. Umsjón: Helgi Jónsson. Áhugasamir mega endilega gerast „áskrifendur“ að rásinni, sem kostar ekkert, - með því að ýta að rauða kassann í horninu niðri - eða bara svarta kassann með SUBSCRIBE hér fyrir ofan!",
+    "series": "stakir-thaettir",
+    "season": null,
+    "episode": null,
+    "publishDate": "2026-09-29",
+    "seconds": 1636,
+    "embeddable": true,
+    "thumbnail": {
+     "file": "tv/bU3wlapHpl8.jpg",
+     "width": 1280,
+     "height": 720
+    },
+    "url": "https://www.youtube.com/watch?v=bU3wlapHpl8"
+   },
+   {
+    "id": "6UU4ecSMX4g",
+    "title": "Svartá - Eigi skal höggva",
+    "youtubeTitle": "Svartá - Eigi skal höggva",
+    "description": "Eitt fyrsta samstarfsverkefni okkar Pálma Gunnarssonar var þessi mynd um Svartá í Bárðardal, þegar til stóð að virkja hana. Pálma líkaði ekki það ráðabrugg og úr varð þessi fróðlega mynd. Myndatöku annaðist Friðþjófur Helgason en Helgi Jónsson kom að sem framleiðandi. Frumsýnd á RÚV.",
+    "series": "stakir-thaettir",
+    "season": null,
+    "episode": null,
+    "publishDate": "2026-09-21",
+    "seconds": 1331,
+    "embeddable": true,
+    "thumbnail": {
+     "file": "tv/6UU4ecSMX4g.jpg",
+     "width": 1280,
+     "height": 720
+    },
+    "url": "https://www.youtube.com/watch?v=6UU4ecSMX4g"
+   },
+   {
+    "id": "OC61EhVykRw",
+    "title": "Berjadagar 2023 - 2",
+    "youtubeTitle": "Berjadagar 2023 - 2",
+    "description": "Hér kemur seinni hluti lags á Berjadögum í Ólafsfirði 2023.",
+    "series": "stakir-thaettir",
+    "season": null,
+    "episode": null,
+    "publishDate": "2026-05-06",
+    "seconds": 1397,
+    "embeddable": true,
+    "thumbnail": {
+     "file": "tv/OC61EhVykRw.jpg",
+     "width": 1280,
+     "height": 720
+    },
+    "url": "https://www.youtube.com/watch?v=OC61EhVykRw"
+   },
+   {
+    "id": "4UTjqhQKg4o",
+    "title": "Berjadagar 2023 - 1",
+    "youtubeTitle": "Berjadagar 2023 - 1",
+    "description": "Berjadagar 2023 - hlustið - 1. Þökk sé fjölskyldunni í Garðshorni, Siggu, Madda, Ödda og feðginunum Sigursveini og Ólöfu. Þau eiga þessa hátíð.",
+    "series": "stakir-thaettir",
+    "season": null,
+    "episode": null,
+    "publishDate": "2026-05-06",
+    "seconds": 271,
+    "embeddable": true,
+    "thumbnail": {
+     "file": "tv/4UTjqhQKg4o.jpg",
+     "width": 1280,
+     "height": 720
+    },
+    "url": "https://www.youtube.com/watch?v=4UTjqhQKg4o"
+   },
+   {
+    "id": "op8YvrjQA68",
+    "title": "Akranes í blíðu og stríðu",
+    "youtubeTitle": "Akranes í blíðu og stríðu",
+    "description": "Hér ber fyrir augu eitt og annað sem tengist því þegar menn reyna að bjarga menningarverðmætum sveitarfélags. Ljósmyndir koma þar mikið við sögu, enda Akranes myndríkur bær. Þáttagerð: Friðþjófur Helgason.",
+    "series": "stakir-thaettir",
+    "season": null,
+    "episode": null,
+    "publishDate": "2026-05-01",
+    "seconds": 502,
+    "embeddable": true,
+    "thumbnail": {
+     "file": "tv/op8YvrjQA68.jpg",
+     "width": 1280,
+     "height": 720
+    },
+    "url": "https://www.youtube.com/watch?v=op8YvrjQA68"
+   },
+   {
+    "id": "fJVXp2AKlwg",
+    "title": "Víkingur - loðnuveiði",
+    "youtubeTitle": "Víkingur - loðnuveiði",
+    "description": "Nú er loðnuvertíð 2026 lokið, vertíð sem skiptir íslenska þjóðarbúið miklu máli. Friðþjófur Helgason og Linda Blöndal fóru á sjó og fylgdust með veiðunum. Gerir fólk almennt sér grein fyrir hvernig veiðar fara fram? Hvernig lífið er á sjó, þar sem ekkert fast land er undir fótum! Er ekki bara fínt að gefa fólki beint í æð? Gjösssovel.",
+    "series": "stakir-thaettir",
+    "season": null,
+    "episode": null,
+    "publishDate": "2026-04-12",
+    "seconds": 1548,
+    "embeddable": true,
+    "thumbnail": {
+     "file": "tv/fJVXp2AKlwg.jpg",
+     "width": 1280,
+     "height": 720
+    },
+    "url": "https://www.youtube.com/watch?v=fJVXp2AKlwg"
+   },
+   {
+    "id": "NcdUyMPPLpQ",
+    "title": "Upplifðu allt Vesturland",
+    "youtubeTitle": "Upplifðu allt Vesturland",
+    "description": "Í þessum staka þætti er farið vítt um Vesturland. Umsjón: Steinar Berg. Myndataka og klipping: Friðþjófur Helgason. Þulur: Benedikt Erlingsson. Tónlist: Valgeir Guðjónsson og Eyþór Gunnarsson.",
+    "series": "stakir-thaettir",
+    "season": null,
+    "episode": null,
+    "publishDate": "2026-04-10",
+    "seconds": 866,
+    "embeddable": true,
+    "thumbnail": {
+     "file": "tv/NcdUyMPPLpQ.jpg",
+     "width": 1280,
+     "height": 720
+    },
+    "url": "https://www.youtube.com/watch?v=NcdUyMPPLpQ"
+   },
+   {
+    "id": "LNqbKpvY3Uw",
+    "title": "Akstur í óbyggðum - Ómar Ragnarsson",
+    "youtubeTitle": "Akstur í óbyggðum - Ómar Ragnarsson",
+    "description": "Hér skreppur Ómar Ragnarsson út í óvissuna og fjallar á sinn hátt um akstur í óbyggðum. Meðal ferðafélaga er Guðmundur Jónasson, frumkvöðull í ferðamennsku.",
+    "series": "stakir-thaettir",
+    "season": null,
+    "episode": null,
+    "publishDate": "2026-04-01",
+    "seconds": 2555,
+    "embeddable": true,
+    "thumbnail": {
+     "file": "tv/LNqbKpvY3Uw.jpg",
+     "width": 1280,
+     "height": 720
+    },
+    "url": "https://www.youtube.com/watch?v=LNqbKpvY3Uw"
+   },
+   {
+    "id": "vDtwN6jPDpU",
+    "title": "Íslandsljóð",
+    "youtubeTitle": "Íslandsljóð",
+    "description": "Ómar Ragnarsson segir frá lagi og ljóði. Fallegum manni fylgir fallegt lag. Landi og þjóð.",
+    "series": "stakir-thaettir",
+    "season": null,
+    "episode": null,
+    "publishDate": "2026-03-27",
+    "seconds": 429,
+    "embeddable": true,
+    "thumbnail": {
+     "file": "tv/vDtwN6jPDpU.jpg",
+     "width": 1280,
+     "height": 720
+    },
+    "url": "https://www.youtube.com/watch?v=vDtwN6jPDpU"
+   },
+   {
+    "id": "sUdBZzGUSkw",
+    "title": "Þar sem himinn frýs við jörð",
+    "youtubeTitle": "Þar sem himinn frýs við jörð",
+    "description": "Nokkrir Íslendingar lögðu í ævintýraferð til Kanada, nánar tiltekið á heimskautsslóðir. Einkar fróðlegur þáttur um spennandi ferð, þáttur sem hvergi hefur birst áður. Myndataka og klipping: Friðþjófur Helgason. Þulur: Magnús Þór Hafsteinsson.",
+    "series": "stakir-thaettir",
+    "season": null,
+    "episode": null,
+    "publishDate": "2026-03-21",
+    "seconds": 3832,
+    "embeddable": true,
+    "thumbnail": {
+     "file": "tv/sUdBZzGUSkw.jpg",
+     "width": 1280,
+     "height": 720
+    },
+    "url": "https://www.youtube.com/watch?v=sUdBZzGUSkw"
+   },
+   {
+    "id": "RsgI7KXweYk",
+    "title": "Gísli Rúnar segir frá Ævari Kvaran - 1",
+    "youtubeTitle": "Gísli Rúnar segir frá Ævari Kvaran - 1",
+    "description": "Gísli Rúnar Jónsson (1953-2020) kunni margar sögur og hann kunni að segja þær. Við erum þegar búin að hlusta á hann segja frá uppáhaldi sínu, Bessa Bjarnasyni leikara, en hér segir hann frá öðrum merkum manni sem hann kynntist, Ævari R. Kvaran, sem var leikari og lífskúnstner, ekki eins þekktur og Bessi, en snillingur á sinn hátt. Fleiri félagar úr leikhúsheiminum koma við sögu. Fyrri hluti.",
+    "series": "stakir-thaettir",
+    "season": null,
+    "episode": null,
+    "publishDate": "2025-01-09",
+    "seconds": 1315,
+    "embeddable": true,
+    "thumbnail": {
+     "file": "tv/RsgI7KXweYk.jpg",
+     "width": 1280,
+     "height": 720
+    },
+    "url": "https://www.youtube.com/watch?v=RsgI7KXweYk"
+   },
+   {
+    "id": "ZN1qNd0ugRg",
+    "title": "Guðni Ágústsson 75 ára - seinni hluti",
+    "youtubeTitle": "Guðni Ágústsson 75 ára - seinni hluti",
+    "description": "Guðni Ágústsson - 75 ára afmælisveislan í apríl 2024 - seinni hluti. Hér er það Guðni sjálfur sem talar, auk þess sem Gissur Páll Gissurarson þenur raddböndin svo um munar.",
+    "series": "stakir-thaettir",
+    "season": null,
+    "episode": null,
+    "publishDate": "2024-08-29",
+    "seconds": 1327,
+    "embeddable": true,
+    "thumbnail": {
+     "file": "tv/ZN1qNd0ugRg.jpg",
+     "width": 1280,
+     "height": 720
+    },
+    "url": "https://www.youtube.com/watch?v=ZN1qNd0ugRg"
+   },
+   {
+    "id": "hRVn_HMdkYA",
+    "title": "Gísli Rúnar segir frá Bessa",
+    "youtubeTitle": "Gísli Rúnar segir frá Bessa",
+    "description": "Hér segir Gísli Rúnar Jónsson (1953-2020) frá æskuhetju sinni, Bessa Bjarnasyni, leikara (1930-2005). Frumbirting hér 28. júlí - á dánardegi Gísla. Best er að horfa á þessa svart/hvítu upptöku í litlum ramma. Engin músík, bara ein rödd.",
+    "series": "stakir-thaettir",
+    "season": null,
+    "episode": null,
+    "publishDate": "2024-07-27",
+    "seconds": 1742,
+    "embeddable": true,
+    "thumbnail": {
+     "file": "tv/hRVn_HMdkYA.jpg",
+     "width": 1280,
+     "height": 720
+    },
+    "url": "https://www.youtube.com/watch?v=hRVn_HMdkYA"
+   },
+   {
+    "id": "H0YzkoPFJ18",
+    "title": "Guðni - ræður!",
+    "youtubeTitle": "Guðni - ræður!",
+    "description": "Guðni Ágústsson, fyrrum þingmaður og ráðherra, varð 75 ára 9. apríl 2024. Þá var haldin mikil veisla á Grand Hótel í Reykjavík. Hér eru sýnishorn af ræðum vina og samferðamanna hans. Þennan sama dag var ný ríkisstjórn mynduð og meðan beðið var eftir nýju ráðherrunum hlaut ríkisstjórnin nafnið Guðný!",
+    "series": "stakir-thaettir",
+    "season": null,
+    "episode": null,
+    "publishDate": "2024-07-14",
+    "seconds": 2264,
+    "embeddable": true,
+    "thumbnail": {
+     "file": "tv/H0YzkoPFJ18.jpg",
+     "width": 1280,
+     "height": 720
+    },
+    "url": "https://www.youtube.com/watch?v=H0YzkoPFJ18"
+   },
+   {
+    "id": "Kc3Iz0p44WE",
+    "title": "Guðrún Helgadóttir (1935-2022)",
+    "youtubeTitle": "Guðrún Helgadóttir (1935-2022)",
+    "description": "Guðrún Helgadóttir er þekktust sem rithöfundur og mun lifa sem slík með þjóðinni, líklega besti barnabókahöfundur þjóðarinnar. En hún var áberandi í stjórnmálum þegar hún var og hét, fyrsti kvenforseti alþingis í heiminum hvorki meira né minna. Hér birtist viðtal sem Helgi Jónsson tók við hana þegar hún varð áttræð.",
+    "series": "stakir-thaettir",
+    "season": null,
+    "episode": null,
+    "publishDate": "2023-08-15",
+    "seconds": 3213,
+    "embeddable": true,
+    "thumbnail": {
+     "file": "tv/Kc3Iz0p44WE.jpg",
+     "width": 1280,
+     "height": 720
+    },
+    "url": "https://www.youtube.com/watch?v=Kc3Iz0p44WE"
+   },
+   {
+    "id": "fwrWaAIWM3Q",
+    "title": "Helgamagrastræti - minningar skólameistara",
+    "youtubeTitle": "Helgamagrastræti - minningar skólameistara",
+    "description": "Tryggvi Gíslason, skólameistari MA í 30 ár, fæddist í Norðfirði en fluttist með fjölskyldu sinni til Akureyrar 8 ára. Gatan hans var Helgamagrastræti, og það var hann sem átti frumkvæðið að þessari heimildamynd - hann bað mig um að vera með. Ég tók það sem hól, því menntaskólaárin mín voru ekki alveg slétt og felld, síður en svo. En Tryggvi sýndi og sannaði manngæsku sína með því að heyra í mér, syndaselnum. Viðmælendur eru Ásdís Karlsdóttir, Bjarni Bjarnason og Viðar Garðarsson sem margir muna eftir sem Vidda í Skíðaþjónustunni. Ég sakna hans sárlega. Drónaskot eru eftir gamlan ungnema frá Ólafsfirði, Braga Óskarsson, og sendi ég honum hjartans þakkir.",
+    "series": "stakir-thaettir",
+    "season": null,
+    "episode": null,
+    "publishDate": "2023-05-11",
+    "seconds": 1724,
+    "embeddable": true,
+    "thumbnail": {
+     "file": "tv/fwrWaAIWM3Q.jpg",
+     "width": 1280,
+     "height": 720
+    },
+    "url": "https://www.youtube.com/watch?v=fwrWaAIWM3Q"
+   },
+   {
+    "id": "Qbessd0JgUM",
+    "title": "Gásahátíðin - miðaldadagar",
+    "youtubeTitle": "Gásahátíðin - miðaldadagar",
+    "description": "Gásahátíðin var haldin á Gásum við Eyjafjörð árum saman, þar til fyrir tveimur árum - þá gafst þetta duglega fólk upp á sjálfboðastarfinu sem einkenndi hátíðina öll þessi ár. Þetta var stórkostleg hátíð, mikið fyrir augað og eyrað. Þessi þáttur er tilraun til að endurskapa stemminguna á 40 mínútum.",
+    "series": "stakir-thaettir",
+    "season": null,
+    "episode": null,
+    "publishDate": "2023-04-29",
+    "seconds": 2396,
+    "embeddable": true,
+    "thumbnail": {
+     "file": "tv/Qbessd0JgUM.jpg",
+     "width": 1280,
+     "height": 720
+    },
+    "url": "https://www.youtube.com/watch?v=Qbessd0JgUM"
+   },
+   {
+    "id": "9gXwYo8kc-M",
+    "title": "Kaffibrúsakarlarnir",
+    "youtubeTitle": "Kaffibrúsakarlarnir",
+    "description": "Viðtal við Kaffibrúsakarlana Gísla Rúnar Jónsson og Júlíus Brjánsson þar sem þeir segja frá upphafinu og hvernig sagan þróaðist. Leynigesturinn er Gunnar Helgason, leikstjóri og rithöfundur, sem vann mikið með þessum miklu meisturum. Dagskrárgerð, myndataka og klipping: Helgi Jónsson.",
+    "series": "stakir-thaettir",
+    "season": null,
+    "episode": null,
+    "publishDate": "2023-04-13",
+    "seconds": 4598,
+    "embeddable": true,
+    "thumbnail": {
+     "file": "tv/9gXwYo8kc-M.jpg",
+     "width": 1280,
+     "height": 720
+    },
+    "url": "https://www.youtube.com/watch?v=9gXwYo8kc-M"
+   }
+  ]
+ }
+}

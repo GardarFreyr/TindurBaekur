@@ -11,6 +11,7 @@ export const contact = {
 
 // Image sources. `file` is the untouched original in /originals.
 import { coverImages } from './books.mjs';
+import { readFileSync } from 'node:fs';
 
 export const images = {
   logo: {
@@ -76,3 +77,16 @@ export const series = [
   { title: 'Dóri stóri', accent: '#d2a43b' },
   { title: 'Sibba subb', accent: '#e07a2e' },
 ];
+
+// TindurTV thumbnails (originals/tv/<id>.jpg, saved by `npm run tv:update`).
+// Cropped to 16:9 at build time; YouTube's 4:3 fallbacks have letterbox bars.
+export const tv = JSON.parse(readFileSync(new URL('./tv-data.json', import.meta.url), 'utf8'));
+for (const v of Object.values(tv.collections).flat()) {
+  if (!v.thumbnail || images[`tv-${v.id}`]) continue;
+  const width = v.thumbnail.width, height = Math.round(width * 9 / 16);
+  images[`tv-${v.id}`] = {
+    file: v.thumbnail.file, width, height, crop: true,
+    widths: [...[400, 640, 960].filter((w) => w < width - 40), width],
+    fallback: 'jpg',
+  };
+}

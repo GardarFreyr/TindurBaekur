@@ -5,6 +5,7 @@ import { mkdir, copyFile, writeFile, rm } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import { images } from './src/data.mjs';
 import { renderHome, renderBook, books, PUBLIC, SITE_URL } from './src/page.mjs';
+import { collections, renderTvHome, renderTvCollection, tvPaths } from './src/tv.mjs';
 
 const DIST = 'dist';
 const FONTS = [
@@ -30,7 +31,9 @@ for (const [key, img] of Object.entries(images)) {
       const name = `${key}-${w}.${fmt}`;
       const cached = `${cache}/${name}`;
       if (!existsSync(cached)) {
-        let p = sharp(input).resize({ width, withoutEnlargement: true });
+        let p = img.crop
+          ? sharp(input).resize({ width, height: Math.round(width * img.height / img.width), fit: 'cover' })
+          : sharp(input).resize({ width, withoutEnlargement: true });
         if (fmt === 'webp') p = p.webp({ quality: 84, alphaQuality: 100 });
         if (fmt === 'jpg') p = p.flatten({ background: '#ffffff' }).jpeg({ quality: 84, mozjpeg: true });
         if (fmt === 'png') p = p.png({ compressionLevel: 9 });
@@ -44,7 +47,7 @@ for (const [key, img] of Object.entries(images)) {
 for (const f of ['styles.css', 'main.js']) await copyFile(`src/${f}`, `${DIST}/${f}`);
 if (PUBLIC) {
   await writeFile(`${DIST}/robots.txt`, `User-agent: *\nAllow: /\n\nSitemap: ${SITE_URL}/sitemap.xml\n`);
-  const urls = ['/', ...books.map((b) => `/baekur/${b.slug}/`)];
+  const urls = ['/', ...books.map((b) => `/baekur/${b.slug}/`), ...tvPaths];
   await writeFile(`${DIST}/sitemap.xml`, `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${SITE_URL}${u}</loc></url>`).join('\n')}\n</urlset>\n`);
 } else {
   // Not approved for launch yet: keep search engines out (meta tag, header, robots.txt).
@@ -56,5 +59,12 @@ for (const b of books) {
   await mkdir(`${DIST}/baekur/${b.slug}`, { recursive: true });
   await writeFile(`${DIST}/baekur/${b.slug}/index.html`, renderBook(b));
 }
+await mkdir(`${DIST}/tv`, { recursive: true });
+await writeFile(`${DIST}/tv/index.html`, renderTvHome());
+for (const c of collections) {
+  await mkdir(`${DIST}/tv/${c.slug}`, { recursive: true });
+  await writeFile(`${DIST}/tv/${c.slug}/index.html`, renderTvCollection(c));
+}
 console.log(`${books.length} book pages`);
+console.log(`${tvPaths.length} TindurTV pages (${collections.map((c) => `${c.name}: ${c.videos.length}`).join(', ')})`);
 console.log(`Built dist/ (${PUBLIC ? 'PUBLIC: indexable' : 'not public: noindex'})`);

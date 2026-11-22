@@ -113,3 +113,14 @@ Source: Helgi's "Tindur - textar við bækurnar.docx" (20 book texts) + 13 new c
 - Removed all demo content: the "Sýnidæmi til yfirlestrar · Ekki fullbúin vefverslun" strip, the "Merkja tillögur að texta" toggle and `data-proposed` marks, the "Kápa væntanleg" label on covers, the "Nánari bókarupplýsingar …" note on book pages, the order note under the filters, and demo wording in titles, descriptions and the footer. The footer now reads "© <year> Bókaútgáfan Tindur · Vefhönnun: Gardarvefur".
 - Launch switch: `TINDUR_PUBLIC=1` (env). Off (the default), the build writes the noindex meta tag, a `dist/_headers` X-Robots-Tag and a robots.txt that blocks everything. On, it writes canonical and og:url for https://tindurutgafa.is, an open robots.txt and `sitemap.xml`, and no noindex. The old noindex header in `netlify.toml` was moved into the build so the switch controls everything. To launch, add `TINDUR_PUBLIC = "1"` under `[build.environment]` in netlify.toml, but only after Helgi approves.
 - Domain: tindurutgafa.is already resolves to this Netlify site (checked 2026-11-18). Public launch approved; `TINDUR_PUBLIC = "1"` is set in netlify.toml.
+
+---
+
+## Update 2026-11-22 – TindurTV
+
+- Source: Helgi's YouTube channel TindurTV (https://www.youtube.com/@TindurTV, id UC0day7iA-LGriGhZb3hnxPg). Verified through his playlists (BLIK ÚR BERNSKU 1–3, SORGIN GLEYMIR ENGUM, STAKIR ÞÆTTIR, STAKIR ÞÆTTIR 2026) and video descriptions ("Dagskrárgerð: Helgi Jónsson", "eftir Helga Jónsson").
+- Pages: `/tv/`, `/tv/blik-ur-bernsku/`, `/tv/sorgin-gleymir-engum/`, `/tv/stakir-thaettir/`. There's a TindurTV section on the homepage (before "Um Tind") and a TindurTV item in the main and mobile menus. TV pages are in the sitemap.
+- Data: `src/tv.config.mjs` lists which playlists feed each collection, plus an `exclude` list. `npm run tv:update` reads the public playlist and watch pages (no API key), keeps only playable TindurTV videos, writes `src/tv-data.json` and saves each thumbnail once to `originals/tv/<id>.jpg`. The build crops thumbnails to 16:9 and makes WebP and JPG sizes.
+- Playback: the site shows a thumbnail with a play button, and nothing loads from YouTube until a visitor presses play. Videos are embedded privacy-enhanced (youtube-nocookie.com). Every video also links straight to YouTube, and the cards work as plain YouTube links without JavaScript. Clicking a card plays it in the page's player and sets `#v=<id>`, so the link can be shared.
+- Display titles are the YouTube titles with the series name trimmed off (`displayTitle()`); the original is kept as `youtubeTitle`. Card text is the first paragraph of the YouTube description. Episode numbers are shown only for Sorgin gleymir engum, where the descriptions state them.
+- Wording I wrote (needs Helgi's OK): "Sögur í mynd", the TindurTV intro line, and the one-line intro for each collection.
