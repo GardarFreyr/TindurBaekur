@@ -4,7 +4,7 @@
   "name": "TindurTV",
   "url": "https://www.youtube.com/@TindurTV"
  },
- "fetchedAt": "2026-11-22",
+ "fetchedAt": "2026-12-16",
  "collections": {
   "blik-ur-bernsku": [
    {
@@ -78,6 +78,24 @@
      "height": 720
     },
     "url": "https://www.youtube.com/watch?v=wUfG-lzfeh4"
+   },
+   {
+    "id": "g4BLqR6CPgY",
+    "title": "Vigdís Grímsdóttir",
+    "youtubeTitle": "Blik úr bernsku 1 - Vigdís Grímsdóttir",
+    "description": "Einhver fallegasta kona sem tilveran hefur búið til. Einlæg, skemmtileg.",
+    "series": "blik-ur-bernsku",
+    "season": 1,
+    "episode": null,
+    "publishDate": "2023-04-17",
+    "seconds": null,
+    "embeddable": true,
+    "thumbnail": {
+     "file": "tv/g4BLqR6CPgY.jpg",
+     "width": 1280,
+     "height": 720
+    },
+    "url": "https://www.youtube.com/watch?v=g4BLqR6CPgY"
    },
    {
     "id": "8iA7o8kA4lc",
