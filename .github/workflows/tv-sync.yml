@@ -29,6 +29,8 @@ on:
       - 'scripts/update-tv.mjs'
       - 'scripts/tv-sync-lib.mjs'
       - 'scripts/tv-sync.test.mjs'
+      - 'scripts/tv-http.mjs'
+      - 'scripts/tv-http.test.mjs'
       - 'src/tv.config.mjs'
 
 permissions:

@@ -134,7 +134,8 @@ Source: Helgi's "Tindur - textar við bækurnar.docx" (20 book texts) + 13 new c
   - Existing videos keep their details when a watch page is blocked or rate-limited.
   - A video is removed only when it is out of all its collection's playlists (all read successfully), or YouTube says it is private or deleted. More than 3 removals in one run, or an emptied collection, aborts the run. Tick "allow_removals" on a manual run to allow a larger cleanup.
   - Video ids are validated, other channels' videos are ignored, and a video in two collections' playlists appears once (in the first collection).
-  - Requests time out after 20 s and retry with backoff, including on HTTP 429.
+  - Requests time out after 20 s and retry with backoff, including on HTTP 429 (`scripts/tv-http.mjs`). Waits YouTube asks for are capped at 30 s, and each run has a 10-minute fetch budget (`TV_TIME_BUDGET_MIN`); when it runs out, the videos not yet checked are kept as they were, nothing is removed, and the run ends with a warning well inside the job's 20-minute timeout. (A run on 2026-12-14 was cancelled by that timeout before this.)
+  - A new video that YouTube says cannot be played (e.g. blocked by a copyright claim) is never added from the RSS feed.
   - Only one sync runs at a time (`concurrency`).
 - Each run's result (added, removed, kept, warnings) is in the Actions run summary.
 - The repo is public, so Actions minutes are free. GitHub disables schedules in public repos after 60 days without commits; the workflow's last step re-enables itself on every run to prevent that.

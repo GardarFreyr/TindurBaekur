@@ -11,33 +11,23 @@
 //
 // Exit codes: 0 = done (changed or not), 1 = aborted, nothing written.
 // Env: TV_ALLOW_REMOVALS=1 lifts the "max 3 removals per run" safeguard.
+//      TV_TIME_BUDGET_MIN (default 10) caps the time spent fetching from YouTube;
+//      when it is used up, the remaining videos are kept as they were.
 import { readFile, writeFile, mkdir, appendFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import sharp from 'sharp';
 import * as config from '../src/tv.config.mjs';
 import { sync, parseFeed, SyncAbort, validate } from './tv-sync-lib.mjs';
+import { createGetter } from './tv-http.mjs';
 
 const DATA = 'src/tv-data.json';
 const UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36';
 const headers = { 'User-Agent': UA, 'Accept-Language': 'en', Cookie: 'CONSENT=YES+cb; SOCS=CAI' };
-const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const gh = !!process.env.GITHUB_ACTIONS;
 
-// fetch with a timeout, retries and backoff on network errors, 429 and 5xx.
-async function get(url, { attempts = 4, okStatuses = [] } = {}) {
-  let last;
-  for (let i = 0; i < attempts; i++) {
-    if (i) await sleep(1500 * 2 ** (i - 1) + Math.random() * 500);
-    try {
-      const r = await fetch(url, { headers, signal: AbortSignal.timeout(20000) });
-      if (r.ok || okStatuses.includes(r.status)) return r;
-      last = new Error(`HTTP ${r.status}`);
-      if (r.status === 429) await sleep(Number(r.headers.get('retry-after')) * 1000 || 10000);
-      else if (r.status < 500) break; // 4xx other than 429 will not get better
-    } catch (e) { last = e; }
-  }
-  throw last;
-}
+const budgetMin = Number(process.env.TV_TIME_BUDGET_MIN) || 10;
+const http = createGetter({ budgetMs: budgetMin * 60_000, headers });
+const get = http.get;
 const text = async (url) => (await get(url)).text();
 
 function json(html, name) {
@@ -56,7 +46,7 @@ async function fetchPlaylist(id) {
   const ids = [];
   for (const v of walk(d, 'lockupViewModel')) if (/^[\w-]{11}$/.test(v.contentId ?? '') && !ids.includes(v.contentId)) ids.push(v.contentId);
   for (const v of walk(d, 'playlistVideoRenderer')) if (v.videoId && !ids.includes(v.videoId)) ids.push(v.videoId);
-  await sleep(500);
+  await http.wait(500);
   return ids;
 }
 
@@ -68,7 +58,7 @@ async function fetchFeed(id) {
 
 async function fetchVideo(id) {
   const p = json(await text(`https://www.youtube.com/watch?v=${id}&hl=en`), 'ytInitialPlayerResponse');
-  await sleep(400);
+  await http.wait(400);
   if (!p) throw new Error('watch page had no player data');
   const vd = p.videoDetails ?? {};
   const mf = p.microformat?.playerMicroformatRenderer ?? {};
@@ -95,7 +85,7 @@ async function getThumbnail(id) {
   const file = `originals/tv/${id}.jpg`;
   if (!existsSync(file)) {
     for (const name of ['maxresdefault', 'sddefault', 'hqdefault']) {
-      const r = await fetch(`https://i.ytimg.com/vi/${id}/${name}.jpg`, { headers, signal: AbortSignal.timeout(20000) }).catch(() => null);
+      const r = await get(`https://i.ytimg.com/vi/${id}/${name}.jpg`).catch(() => null); // 404 = that size does not exist
       if (!r?.ok) continue;
       const buf = Buffer.from(await r.arrayBuffer());
       const { width } = await sharp(buf).metadata();
@@ -123,6 +113,7 @@ try {
     limits: { maxRemovals: process.env.TV_ALLOW_REMOVALS === '1' ? Infinity : 3 },
     log: (m) => console.log(m),
   });
+  if (http.budgetUsedUp()) warnings.push(`the ${budgetMin}-minute time budget for YouTube ran out (YouTube was slow or throttling); videos not reached were kept as they were and will be checked on the next run`);
   validate(data, config, existsSync);
 
   const counts = config.COLLECTIONS.map((c) => `${c.name}: ${data.collections[c.slug].length}`).join(', ');

@@ -294,6 +294,29 @@ test('new video whose details cannot be read at all is left for the next run', a
   assert.ok(next.data.collections[STAKIR.slug].some((v) => v.id === id));
 });
 
+test('time budget runs out partway through a run: nothing lost, nothing removed', async () => {
+  // After the first playlist page every fetch fails, as when tv-http's time budget is used up.
+  const { yt, data } = await baseline();
+  const before = sizes(data);
+  const early = addVideo(yt.world, BLIK, BLIK.playlists[0]);
+  for (const c of config.COLLECTIONS) takeOutOfPlaylists(yt.world, data.collections[c.slug].at(-1).id); // removals that must wait
+  let calls = 0;
+  const limit = (f) => async (...a) => { if (++calls > 1) throw new Error('time budget used up'); return f(...a); };
+  const r = await sync({ config, previous: clone(data), ...yt,
+    fetchPlaylist: limit(yt.fetchPlaylist), fetchFeed: limit(yt.fetchFeed), fetchVideo: limit(yt.fetchVideo), checkAvailable: limit(yt.checkAvailable) });
+  for (const v of allVideos(data)) assert.ok(allVideos(r.data).some((x) => x.id === v.id), `${v.id} lost`);
+  assert.deepEqual(r.report.removed, []);
+  assert.deepEqual(sizes(r.data), before);
+  assert.equal(r.changed, false);
+  assert.ok(r.warnings.some((w) => w.includes(early)), 'the new video is noted for the next run');
+  assertNoDuplicates(r.data);
+  validate(r.data, config);
+  // The next run, with time to spare, catches up.
+  const next = await run(yt, r.data);
+  assert.ok(next.data.collections[BLIK.slug].some((v) => v.id === early));
+  assert.equal(total(next.data), total(data) + 1 - config.COLLECTIONS.length);
+});
+
 test('a video taken out of its playlist is removed', async () => {
   const { yt, data } = await baseline();
   const before = sizes(data);
