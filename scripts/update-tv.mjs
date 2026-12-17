@@ -80,6 +80,7 @@ async function fetchVideo(id) {
     publishDate: (mf.publishDate ?? '').slice(0, 10) || null,
     status: p.playabilityStatus?.status ?? 'UNKNOWN',
     embeddable: p.playabilityStatus?.playableInEmbed ?? null,
+    reason: p.playabilityStatus?.reason ?? null,
   };
 }
 

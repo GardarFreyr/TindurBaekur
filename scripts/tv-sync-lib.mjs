@@ -135,6 +135,13 @@ export async function sync({ config, previous, fetchPlaylist, fetchFeed, fetchVi
         if (prev.series !== c.slug) report.updated.push(`${id} moved to ${c.name}`);
         return { ...prev, series: c.slug, season };
       }
+      // YouTube answered and said the video cannot be played (e.g. blocked by a
+      // copyright claim). oEmbed and the RSS feed still list such videos, so
+      // never add a new one on their word.
+      if (d && ['UNPLAYABLE', 'ERROR'].includes(d.status)) {
+        report.skipped.push(`${id} (cannot be played on YouTube${d.reason ? `: ${d.reason}` : ''})`);
+        return null;
+      }
       // A new video, but the watch page was blocked: use the feed entry if we have one.
       if (feed && feed.channelId === CHANNEL.id && avail === 'ok') {
         d = { youtubeTitle: feed.title, description: feed.description, publishDate: feed.published, seconds: null, embeddable: true };

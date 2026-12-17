@@ -264,6 +264,22 @@ test('new video while playlist page and watch page are blocked: filled from the 
   assert.deepEqual(sizes(r.data), { ...before, [SORGIN.slug]: before[SORGIN.slug] + 1 });
 });
 
+test('a new video YouTube says cannot be played is not added, even when the feed lists it', async () => {
+  // Real case (Dec 2026): a Blik video blocked by a copyright claim. The playlist
+  // page hides it, but the RSS feed and oEmbed still list it.
+  const { yt, data } = await baseline();
+  const before = sizes(data);
+  const id = addVideo(yt.world, BLIK, BLIK.playlists[0]);
+  const realFetch = yt.fetchVideo;
+  yt.fetchVideo = async (vid) => (vid === id ? { status: 'UNPLAYABLE', reason: 'Video unavailable', channelId: config.CHANNEL.id } : realFetch(vid));
+  yt.failLists.add(BLIK.playlists[0].id); // playlist page fails, so the feed is used
+  const r = await run(yt, data);
+  assert.ok(!allVideos(r.data).some((v) => v.id === id));
+  assert.deepEqual(sizes(r.data), before);
+  assert.equal(r.changed, false);
+  assert.ok(r.report.skipped.some((s) => s.startsWith(id) && s.includes('cannot be played')));
+});
+
 test('new video whose details cannot be read at all is left for the next run', async () => {
   const { yt, data } = await baseline();
   const id = addVideo(yt.world, STAKIR);
