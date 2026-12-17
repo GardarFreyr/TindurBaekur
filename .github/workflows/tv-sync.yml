@@ -28,6 +28,7 @@ on:
       - '.github/workflows/tv-sync.yml'
       - 'scripts/update-tv.mjs'
       - 'scripts/tv-sync-lib.mjs'
+      - 'scripts/tv-sync.test.mjs'
       - 'src/tv.config.mjs'
 
 permissions:

@@ -128,7 +128,7 @@ Source: Helgi's "Tindur - textar við bækurnar.docx" (20 book texts) + 13 new c
 ## Update 2026-11-22 – TindurTV syncs automatically
 - `.github/workflows/tv-sync.yml` runs `npm run tv:update` twice a day (cron 06:23 and 18:23 UTC; GitHub often starts scheduled runs late), on manual "Run workflow", and on pushes that change the sync code. If the videos changed it checks that the site builds, commits `src/tv-data.json` plus any new thumbnails to `main` as github-actions[bot], and Netlify deploys that push. No change means no commit and no deploy.
 - Helgi's part: upload to TindurTV and add the video to the right playlist. It shows on the site after the next run, usually within 12 hours.
-- Safeguards (`scripts/tv-sync-lib.mjs`, tested in `scripts/tv-sync.test.mjs`, `npm test`):
+- Safeguards (`scripts/tv-sync-lib.mjs`, tested in `scripts/tv-sync.test.mjs`, `npm test`). The tests run before every sync, against a generated fixture with relative counts; the real `src/tv-data.json` is only checked for invariants (valid, ordered, thumbnails present, round-trips unchanged), so new or removed videos never break them:
   - If a playlist page fails, the playlist's RSS feed is used to find new videos; nothing is removed from that collection in that run.
   - If YouTube cannot be read at all, the run fails (red in Actions, GitHub emails the repo owner) and nothing is written.
   - Existing videos keep their details when a watch page is blocked or rate-limited.
